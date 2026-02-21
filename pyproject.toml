@@ -1,0 +1,17 @@
+[project]
+name = "rag-assignment"
+version = "0.1.0"
+description = "RAG Assignment"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.0",
+    "langchain>=1.2.10",
+    "langchain-classic>=1.0.1",
+    "langchain-community>=0.4.1",
+    "langchain-google-genai>=4.2.0",
+    "langchain-text-splitters>=1.1.0",
+    "pypdf>=6.7.0",
+    "python-dotenv>=1.2.1",
+    "requests>=2.32.5",
+]

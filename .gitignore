@@ -1,0 +1,63 @@
+# ── Python ────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# ── Environment Variables (API keys – NEVER commit these) ─────────────────
+.env
+.env.local
+.env.*.local
+
+# ── Virtual Environment ───────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── uv / Package Manager ──────────────────────────────────────────────────
+# uv.lock is intentionally NOT ignored so dependency versions are reproducible
+
+# ── Distribution / Packaging ──────────────────────────────────────────────
+build/
+dist/
+*.egg-info/
+*.whl
+
+# ── ChromaDB local vector store ───────────────────────────────────────────
+chroma_db/
+chroma/
+*.chroma
+
+# ── Project Output (generated files) ─────────────────────────────────────
+output/
+
+# ── Data folder (PDFs may be large; exclude from repo) ───────────────────
+data/
+
+# ── Temporary / Helper Scripts ────────────────────────────────────────────
+read_pdf.py
+
+# ── OS Files ──────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# ── Office Temporary Files ────────────────────────────────────────────────
+~$*
+*.tmp
+
+# ── IDE / Editor Settings ─────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.cursor/
+
+# ── Unwanted Project Files ────────────────────────────────────────────────
+Class2_RAG_Assignment.docx
+~$ass2_RAG_Assignment.docx
+GitLink.txt
